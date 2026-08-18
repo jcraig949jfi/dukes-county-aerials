@@ -103,11 +103,14 @@ designation rather than an address.
 Years confirmed present for the Vineyard Haven area: **1938 · 1969 · 1971 · 1985 · 1995 · 1999 · 2003 ·
 2005 · 2008 · 2009 · 2010 · 2012 · 2014 · 2016 · 2018 · 2021 · 2023**
 
-**1969, 1971 and 1985 have been visually confirmed** — the imagery exists and resolves individual
-buildings at these dates. Purchase required; free previews are watermarked.
+⭐ **You do not have to pay to find out what's there.** The **free watermarked previews are enough to
+confirm coverage and to see whether individual buildings resolve** at a given date. **1969, 1971 and
+1985 were verified this way** — the imagery exists and buildings are visible. Purchase only if you need
+an unwatermarked copy.
 
-> ⚠️ **No imagery from this source is reproduced here.** It is copyrighted. Listed only so you know the
-> years exist before spending effort elsewhere.
+> ⚠️ **No imagery from this source is reproduced here.** Previews are watermarked "COPYRIGHTED
+> MATERIAL" and the imagery is commercial. Years are listed only so you know what exists before spending
+> effort elsewhere.
 
 > ⚠️ **Don't buy 1995 onward** — [MassGIS](https://www.mass.gov/orgs/massgis-bureau-of-geographic-information)
 > covers that range free.
