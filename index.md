@@ -40,6 +40,7 @@ A fully worked example follows in [The 1952 worked example](#the-1952-worked-exa
 
 ## Contents
 
+- [⭐ Confirmed Dukes County holdings](#confirmed-dukes-county-holdings) — verified frames, with links
 - [Step 0 — get coordinates first](#step-0--get-coordinates-first)
 - [The archives, ranked](#the-archives-ranked)
 - [USGS EarthExplorer](#1-usgs-earthexplorer)
@@ -55,6 +56,61 @@ A fully worked example follows in [The 1952 worked example](#the-1952-worked-exa
 - [Undocumented NARA endpoints](#undocumented-nara-endpoints)
 - [What to record every time](#what-to-record-every-time)
 - [Gotchas](#gotchas)
+
+---
+
+## Confirmed Dukes County holdings
+
+Specific frames verified to exist, with links where the imagery is free. See
+[the 1952 worked example](#the-1952-worked-example) for how the frame numbers were identified.
+
+### Free and directly available
+
+| What | Date | Scale | Link |
+|---|---|---|---|
+| **USDA photo index mosaic, Dukes County** — the whole flight laid out with frame numbers printed on each frame | flying completed **21 Oct 1952** | 1:20,000 | ⭐ [NARA direct download](https://catalog.archives.gov/medialz/cartographic/rg-145/305871/75713028_008_001.jpg) (7200×5940, ~1.9 MB) · [catalog record](https://catalog.archives.gov/id/75713028) |
+| **DPO-2K-17** — Tisbury | 7 Jul 1952 | 1:20,000 | [UMass, georeferenced](https://geodata.library.umass.edu/catalog/umass-mufs190-1952-dpo2k17-i001) |
+| **DPO-2K-18** — Tisbury | 7 Jul 1952 | 1:20,000 | [UMass, georeferenced](https://geodata.library.umass.edu/catalog/umass-mufs190-1952-dpo2k18-i001) |
+| **DPO-2K-8** — West Tisbury | 7 Jul 1952 | 1:20,000 | [UMass, georeferenced](https://geodata.library.umass.edu/catalog/umass-mufs190-1952-dpo2k8-i001) |
+
+The NARA index is marked **Access: Unrestricted. Use: Unrestricted.** The UMass images are free, served
+over IIIF deep zoom, and georeferenced to **EPSG 26986**.
+
+> ⚠️ **The UMass links need a real browser** — the host serves a Cloudflare challenge to automated
+> requests.
+
+Adjacent frames for stereo: **DPO-2K-7, 2K-16, 2K-19, 2K-20** (same line), **DPO-3K-7 … 3K-12** (line to
+the west), **DPO-2K-36 … 2K-41** (Oak Bluffs, to the east). Same slug pattern.
+
+### Available from MassDOT on request
+
+No public URLs — these are supplied by email request for a nominal fee, delivered by Dropbox. Quote the
+designation rather than an address.
+
+| Designation | Date | Scale | Coverage note |
+|---|---|---|---|
+| **A-4-G 5-211** | 21 Nov 1938 | 1:24,000 | |
+| **A-4-G 12-17** | 12 Jan 1939 | 1:24,000 | |
+| ⭐ **60G 4450** | 30 Apr 1960 | **1:7,200** | Covers **Oak Bluffs** — the Vineyard Haven frame is elsewhere in this run. Ask for the **project 60 G index sheet**. |
+| **GS-VCIQ 1-73** | 13 Nov 1969 | 1:24,000 | Vineyard Haven |
+| **GS-VECR 2-74** | 1 Apr 1977 | 1:80,000 | |
+
+> ⭐ **60G is the series worth chasing.** At 1:7,200 individual structures resolve; at 1:24,000 and
+> 1:80,000 they generally don't.
+
+### Commercially available (HistoricAerials)
+
+Years confirmed present for the Vineyard Haven area: **1938 · 1969 · 1971 · 1985 · 1995 · 1999 · 2003 ·
+2005 · 2008 · 2009 · 2010 · 2012 · 2014 · 2016 · 2018 · 2021 · 2023**
+
+**1969, 1971 and 1985 have been visually confirmed** — the imagery exists and resolves individual
+buildings at these dates. Purchase required; free previews are watermarked.
+
+> ⚠️ **No imagery from this source is reproduced here.** It is copyrighted. Listed only so you know the
+> years exist before spending effort elsewhere.
+
+> ⚠️ **Don't buy 1995 onward** — [MassGIS](https://www.mass.gov/orgs/massgis-bureau-of-geographic-information)
+> covers that range free.
 
 ---
 

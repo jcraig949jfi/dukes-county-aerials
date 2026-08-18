@@ -24,6 +24,12 @@ This guide documents the question that does work, and a **free three-step pipeli
 A fully worked Dukes County example is included, using the 1952 USDA photo index (NARA File Unit
 NAID 75713028) through to free georeferenced images at UMass Amherst.
 
+## Confirmed holdings, with links
+
+The guide includes a **verified frame list** for Dukes County — the free 1952 USDA photo index mosaic
+(direct NARA download), three georeferenced 1952 frames at UMass Amherst, five MassDOT designations
+available on request, and the confirmed HistoricAerials year list.
+
 ## What's covered
 
 - **USGS EarthExplorer** — walkthrough, including the "View Entire Roll" function most users miss
